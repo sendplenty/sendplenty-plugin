@@ -1,0 +1,21 @@
+{
+  "name": "sendplenty",
+  "version": "1.0.0",
+  "description": "Run email marketing by chat: build contact lists, draft and schedule campaigns, send tests and read opens and clicks.",
+  "author": {
+    "name": "SendPlenty",
+    "url": "https://sendplenty.com"
+  },
+  "homepage": "https://sendplenty.com",
+  "repository": "https://github.com/Parallel-AI-Labs/sendplenty-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email-marketing",
+    "newsletter",
+    "email-campaigns",
+    "contact-lists",
+    "small-business",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://sendplenty.com/privacy"
+}

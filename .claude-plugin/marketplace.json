@@ -1,0 +1,15 @@
+{
+  "name": "sendplenty-plugin",
+  "owner": {
+    "name": "SendPlenty",
+    "url": "https://sendplenty.com"
+  },
+  "plugins": [
+    {
+      "name": "sendplenty",
+      "source": "./",
+      "description": "Run email marketing by chat: lists, campaigns, tests and results."
+    }
+  ],
+  "description": "SendPlenty's plugin for email marketing by chat."
+}

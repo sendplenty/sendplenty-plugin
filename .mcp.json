@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "sendplenty": { "type": "http", "url": "https://app.sendplenty.com/api/v0/mcp/tools" }
+  }
+}
