@@ -1,0 +1,11 @@
+{
+  "name": "sendplenty",
+  "version": "1.0.0",
+  "description": "Run email marketing by chat: build contact lists, draft and schedule campaigns, send tests and read opens and clicks.",
+  "mcpServers": {
+    "sendplenty": {
+      "httpUrl": "https://app.sendplenty.com/api/v0/mcp/tools"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

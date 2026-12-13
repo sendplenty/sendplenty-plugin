@@ -14,6 +14,12 @@ Run your email marketing by chat: build contact lists, draft and schedule campai
 /plugin install sendplenty@sendplenty-plugin
 ```
 
+**Gemini CLI**
+
+```
+gemini extensions install https://github.com/Parallel-AI-Labs/sendplenty-plugin
+```
+
 **Claude.ai / Desktop / Grok (grok.com):** add a custom connector with this URL:
 
 ```
