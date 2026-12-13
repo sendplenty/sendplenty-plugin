@@ -7,7 +7,7 @@
     "url": "https://sendplenty.com"
   },
   "homepage": "https://sendplenty.com",
-  "repository": "https://github.com/Parallel-AI-Labs/sendplenty-plugin",
+  "repository": "https://github.com/sendplenty/sendplenty-plugin",
   "license": "MIT",
   "keywords": [
     "email-marketing",
